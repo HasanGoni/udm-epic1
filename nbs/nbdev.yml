@@ -1,0 +1,9 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "udm-epic1"
+  site-url: "https://HasanGoni.github.io/udm-epic1"
+  description: ""
+  repo-branch: main
+  repo-url: "https://github.com/HasanGoni/udm-epic1"

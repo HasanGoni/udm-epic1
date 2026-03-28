@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "udm-epic1"
+dynamic = ["version"]
+description = ""
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+authors = [{name = "hasan", email = "hasanme1412@gmail.com"}]
+keywords = ['nbdev']
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+]
+dependencies = [
+    "fastcore>=1.12.31",
+    "ipykernel>=7.2.0",
+    "jupyter>=1.1.1",
+    "jupyterlab>=4.5.6",
+    "nbdev>=3.0.12",
+    "opencv-python-headless>=4.13.0.92",
+    "python-dotenv>=1.2.2",
+    "timm>=1.0.26",
+    "torch>=2.11.0",
+    "torchvision>=0.26.0",
+    "tqdm>=4.67.3",
+]
+
+[project.urls]
+Repository = "https://github.com/HasanGoni/udm-epic1"
+Documentation = "https://HasanGoni.github.io/udm-epic1/"
+
+[project.entry-points.nbdev]
+udm_epic1 = "udm_epic1._modidx:d"
+
+[tool.setuptools.dynamic]
+version = {attr = "udm_epic1.__version__"}
+
+[tool.setuptools.packages.find]
+include = ["udm_epic1"]
+
+[tool.nbdev]
